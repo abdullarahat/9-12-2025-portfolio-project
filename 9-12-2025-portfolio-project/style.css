@@ -1,0 +1,58 @@
+
+*{
+ 
+ margin: 0;
+ padding: 0;
+ color: black;
+}
+
+#headel{
+    
+    display: flex;
+      padding-right: 500px;
+    gap: 100px;
+}
+
+#head{
+
+   margin: 10px;
+}
+.me{
+
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    padding-left: 10px;
+    gap: 100px;
+   margin-left: 10px;
+}
+
+
+.nav{
+
+   font-weight: bold;
+   padding: 10px;
+   align-items: center;
+}
+
+.btn{
+  
+}
+
+
+#foot{
+
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 5px;
+    color: rgb(250, 0, 0);
+    background-color: rgb(199, 199, 199);
+   
+}
+
+#hero{
+
+    background-image: url("asset/heropick.jpg") ;
+
+   padding: 10px;
+}
